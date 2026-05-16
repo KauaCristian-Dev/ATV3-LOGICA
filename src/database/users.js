@@ -22,7 +22,7 @@ async function deleteUser(id) {
     // Tem que rodar o comando no pgAdmin para que o código funcione (não esquece de conferir se a tabela já foi criada)
     //No lugar de $1 e $2, tem que escrever Pedro Souza e pedro@tste.com (vídeo 2, 6:00 - 7:40)
     const sql = `DELETE FROM users
-                WHERE id_users = $1
+                WHERE id_user = $1
                 RETURNING *`;
     const values = [id];
     const response = await pool.query(sql, values);
